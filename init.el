@@ -32,7 +32,8 @@ This function should only modify configuration layer settings."
 
    ;; List of configuration layers to load.
    dotspacemacs-configuration-layers
-   '(python
+   '(windows-scripts
+     python
      ;; ----------------------------------------------------------------
      ;; Example of useful layers you may want to use right away.
      ;; Uncomment some layer names and press `SPC f e R' (Vim style) or
@@ -489,7 +490,7 @@ It should only modify the values of Spacemacs settings."
    ;; Color highlight trailing whitespace in all prog-mode and text-mode derived
    ;; modes such as c++-mode, python-mode, emacs-lisp, html-mode, rst-mode etc.
    ;; (default t)
-   dotspacemacs-show-trailing-whitespace t 
+   dotspacemacs-show-trailing-whitespace t
 
    ;; Delete whitespace while saving buffer. Possible values are `all'
    ;; to aggressively delete empty line and long sequences of whitespace,
@@ -538,7 +539,7 @@ default it calls `spacemacs/load-spacemacs-env' which loads the environment
 variables declared in `~/.spacemacs.env' or `~/.spacemacs.d/.spacemacs.env'.
 See the header of this file for more information."
   (spacemacs/load-spacemacs-env)
-)
+  )
 
 (defun dotspacemacs/user-init ()
   "Initialization for user code:
@@ -546,7 +547,7 @@ This function is called immediately after `dotspacemacs/init', before layer
 configuration.
 It is mostly for variables that should be set before packages are loaded.
 If you are unsure, try setting them in `dotspacemacs/user-config' first."
-)
+  )
 
 
 (defun dotspacemacs/user-load ()
@@ -554,7 +555,7 @@ If you are unsure, try setting them in `dotspacemacs/user-config' first."
 This function is called only while dumping Spacemacs configuration. You can
 `require' or `load' the libraries of your choice that will be included in the
 dump."
-)
+  )
 
 
 (defun dotspacemacs/user-config ()
@@ -563,7 +564,7 @@ This function is called at the very end of Spacemacs startup, after layer
 configuration.
 Put your configuration code here, except for variables that should be set
 before packages are loaded."
-)
+  )
 
 
 ;; Do not write anything past this comment. This is where Emacs will
@@ -573,19 +574,57 @@ before packages are loaded."
 This is an auto-generated function, do not modify its content directly, use
 Emacs customize menu instead.
 This function is called at the very end of Spacemacs initialization."
-(custom-set-variables
- ;; custom-set-variables was added by Custom.
- ;; If you edit it by hand, you could mess it up, so be careful.
- ;; Your init file should contain only one such instance.
- ;; If there is more than one, they won't work right.
- '(custom-safe-themes
-   '("bffa9739ce0752a37d9b1eee78fc00ba159748f50dc328af4be661484848e476" default))
- '(package-selected-packages
-   '(blacken code-cells company-anaconda anaconda-mode counsel-gtags counsel swiper ivy cython-mode dap-mode lsp-docker lsp-treemacs bui ggtags helm-cscope helm-gtags helm-pydoc importmagic epc ctable concurrent deferred live-py-mode lsp-pyright lsp-python-ms lsp-mode nose pip-requirements pipenv load-env-vars pippel poetry py-isort pydoc pyenv-mode pythonic pylookup pytest pyvenv sphinx-doc stickyfunc-enhance xcscope yapfify yasnippet-snippets ws-butler writeroom-mode winum which-key volatile-highlights vim-powerline vi-tilde-fringe uuidgen use-package unfill undo-tree treemacs-projectile treemacs-persp treemacs-magit treemacs-icons-dired treemacs-evil toc-org term-cursor symon symbol-overlay string-inflection spacemacs-whitespace-cleanup spacemacs-purpose-popwin spaceline-all-the-icons space-doc smeargle restart-emacs request rainbow-delimiters quickrun popwin pcre2el password-generator paradox overseer orgit-forge org-superstar org-rich-yank org-projectile org-present org-pomodoro org-mime org-download org-contrib org-cliplink open-junk-file nameless mwim multi-line macrostep lorem-ipsum link-hint inspector info+ indent-guide hybrid-mode hungry-delete htmlize holy-mode hl-todo highlight-parentheses highlight-numbers highlight-indentation hide-comnt help-fns+ helm-xref helm-themes helm-swoop helm-purpose helm-projectile helm-org-rifle helm-org helm-mode-manager helm-make helm-ls-git helm-git-grep helm-flx helm-descbinds helm-company helm-c-yasnippet helm-ag google-translate golden-ratio gnuplot gitignore-templates git-timemachine git-modes git-messenger git-link fuzzy font-lock+ flycheck-package flycheck-elsa flx-ido fancy-battery eyebrowse expand-region evil-visualstar evil-visual-mark-mode evil-unimpaired evil-tutor evil-textobj-line evil-surround evil-org evil-numbers evil-nerd-commenter evil-mc evil-matchit evil-lisp-state evil-lion evil-indent-plus evil-iedit-state evil-goggles evil-exchange evil-evilified-state evil-escape evil-easymotion evil-collection evil-cleverparens evil-args evil-anzu eval-sexp-fu emr elisp-slime-nav elisp-def editorconfig dumb-jump drag-stuff dotenv-mode dired-quick-sort diminish devdocs define-word column-enforce-mode clean-aindent-mode centered-cursor-mode auto-yasnippet auto-highlight-symbol auto-compile aggressive-indent ace-link ace-jump-helm-line ac-ispell)))
-(custom-set-faces
- ;; custom-set-faces was added by Custom.
- ;; If you edit it by hand, you could mess it up, so be careful.
- ;; Your init file should contain only one such instance.
- ;; If there is more than one, they won't work right.
- )
-)
+  (custom-set-variables
+   ;; custom-set-variables was added by Custom.
+   ;; If you edit it by hand, you could mess it up, so be careful.
+   ;; Your init file should contain only one such instance.
+   ;; If there is more than one, they won't work right.
+   '(custom-safe-themes
+     '("bffa9739ce0752a37d9b1eee78fc00ba159748f50dc328af4be661484848e476" default))
+   '(package-selected-packages
+     '(blacken code-cells company-anaconda anaconda-mode counsel-gtags counsel swiper
+               ivy cython-mode dap-mode lsp-docker lsp-treemacs bui ggtags helm-cscope
+               helm-gtags helm-pydoc importmagic epc ctable concurrent deferred
+               live-py-mode lsp-pyright lsp-python-ms lsp-mode nose pip-requirements
+               pipenv load-env-vars pippel poetry py-isort pydoc pyenv-mode pythonic
+               pylookup pytest pyvenv sphinx-doc stickyfunc-enhance xcscope yapfify
+               yasnippet-snippets ws-butler writeroom-mode winum which-key
+               volatile-highlights vim-powerline vi-tilde-fringe uuidgen use-package
+               unfill undo-tree treemacs-projectile treemacs-persp treemacs-magit
+               treemacs-icons-dired treemacs-evil toc-org term-cursor symon
+               symbol-overlay string-inflection spacemacs-whitespace-cleanup
+               spacemacs-purpose-popwin spaceline-all-the-icons space-doc smeargle
+               restart-emacs request rainbow-delimiters quickrun popwin pcre2el
+               password-generator paradox overseer orgit-forge org-superstar
+               org-rich-yank org-projectile org-present org-pomodoro org-mime
+               org-download org-contrib org-cliplink open-junk-file nameless mwim
+               multi-line macrostep lorem-ipsum link-hint inspector info+ indent-guide
+               hybrid-mode hungry-delete htmlize holy-mode hl-todo highlight-parentheses
+               highlight-numbers highlight-indentation hide-comnt help-fns+ helm-xref
+               helm-themes helm-swoop helm-purpose helm-projectile helm-org-rifle
+               helm-org helm-mode-manager helm-make helm-ls-git helm-git-grep helm-flx
+               helm-descbinds helm-company helm-c-yasnippet helm-ag google-translate
+               golden-ratio gnuplot gitignore-templates git-timemachine git-modes
+               git-messenger git-link fuzzy font-lock+ flycheck-package flycheck-elsa
+               flx-ido fancy-battery eyebrowse expand-region evil-visualstar
+               evil-visual-mark-mode evil-unimpaired evil-tutor evil-textobj-line
+               evil-surround evil-org evil-numbers evil-nerd-commenter evil-mc
+               evil-matchit evil-lisp-state evil-lion evil-indent-plus evil-iedit-state
+               evil-goggles evil-exchange evil-evilified-state evil-escape
+               evil-easymotion evil-collection evil-cleverparens evil-args evil-anzu
+               eval-sexp-fu emr elisp-slime-nav elisp-def editorconfig dumb-jump
+               drag-stuff dotenv-mode dired-quick-sort diminish devdocs define-word
+               column-enforce-mode clean-aindent-mode centered-cursor-mode
+               auto-yasnippet auto-highlight-symbol auto-compile aggressive-indent
+               ace-link ace-jump-helm-line ac-ispell))
+   '(safe-local-variable-values
+     '((powershell-indent-level . 2)
+       (jinx-dir-local-words
+        . "Aporetic Iosevka OneHalfDark OneHalfLight ansi autosuggest autosuggestions bazel bg direnv distros elpaca eza fg fi fzf gcc gdb gitconfig github gls gnupg gpg gsed homebrew justfile lgreen linux lldb llvm nvim posix pushd sed shellcheck sudo terminfo tmux uname unstow unstowing url usr wezterm zinit zinit's zle zsh zshrc"))))
+  (custom-set-faces
+   ;; custom-set-faces was added by Custom.
+   ;; If you edit it by hand, you could mess it up, so be careful.
+   ;; Your init file should contain only one such instance.
+   ;; If there is more than one, they won't work right.
+   )
+  )
